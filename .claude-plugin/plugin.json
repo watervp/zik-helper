@@ -1,7 +1,7 @@
 {
-  "name": "zik-helper",
-  "displayName": "Zik Helper",
-  "version": "0.2.1",
+  "name": "zikfolk-helper",
+  "displayName": "Zikfolk Helper",
+  "version": "0.2.2",
   "description": "Friendly everyday help in plain words: get unstuck one step at a time, make useful lists, and understand confusing letters.",
   "author": {
     "name": "Zikfolk"

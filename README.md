@@ -1,6 +1,6 @@
-# Zik Helper
+# Zikfolk Helper
 
-Friendly everyday help for people who don't feel at home with technology. Zik Helper teaches Claude to use plain words, go one step at a time, and warn you before anything risky.
+Friendly everyday help for people who don't feel at home with technology. Zikfolk Helper teaches Claude to use plain words, go one step at a time, and warn you before anything risky.
 
 ## What it does
 
@@ -18,11 +18,11 @@ You can write in any language Claude understands.
 
 ## Privacy
 
-Zik Helper contains written instructions only. It runs no code, connects to no other service, and collects or stores nothing itself. Your chat is handled by Claude as usual. Please cover ID, account and card numbers before sharing a photo of a letter.
+Zikfolk Helper contains written instructions only. It runs no code, connects to no other service, and collects or stores nothing itself. Your chat is handled by Claude as usual. Please cover ID, account and card numbers before sharing a photo of a letter.
 
 ## Good to know
 
-Claude can make mistakes, so check anything important. Zik Helper gives general help and does not replace a lawyer, doctor or other professional. Lists stay in the chat where you made them. It does not make pictures, music or videos.
+Claude can make mistakes, so check anything important. Zikfolk Helper gives general help and does not replace a lawyer, doctor or other professional. Lists stay in the chat where you made them. It does not make pictures, music or videos.
 
 ## If something doesn't work
 
