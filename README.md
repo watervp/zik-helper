@@ -31,3 +31,5 @@ Start a new chat and use one of the examples above. If it still doesn't work, re
 ## License
 
 Free to install and use. Copying, reselling or republishing it needs permission. See the LICENSE file.
+
+Made by Zikfolk.
