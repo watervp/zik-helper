@@ -1,0 +1,20 @@
+<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">A list to tick off</h2>
+<div style="font-size:18px;line-height:1.4;color:var(--text-primary);border:1px solid var(--border-strong);border-radius:16px;overflow:hidden">
+  <div style="display:flex;gap:12px;align-items:center;background:#17203d;color:#fff;padding:16px">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" style="flex:none"><circle cx="20" cy="20" r="20" fill="#ffc72e"/><circle cx="14" cy="17" r="2.4" fill="#17203d"/><circle cx="26" cy="17" r="2.4" fill="#17203d"/><path d="M12 24c4 6 12 6 16 0" fill="none" stroke="#17203d" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <div><div style="font-size:20px;font-weight:500">Three days at the beach</div><div id="left" aria-live="polite" aria-atomic="true" style="font-size:15px;color:#d5daf0">3 things left</div></div>
+  </div>
+  <div id="items" style="padding:6px 16px">
+    <label style="display:flex;gap:14px;align-items:center;min-height:54px;cursor:pointer;border-bottom:1px solid var(--border)"><input type="checkbox" style="width:26px;height:26px;flex:none;margin:0"><span>Passport or ID <small style="display:block;font-size:15px;color:var(--text-secondary)">Check the date on it today</small></span></label>
+    <label style="display:flex;gap:14px;align-items:center;min-height:54px;cursor:pointer;border-bottom:1px solid var(--border)"><input type="checkbox" style="width:26px;height:26px;flex:none;margin:0"><span>Two swimsuits</span></label>
+    <label style="display:flex;gap:14px;align-items:center;min-height:54px;cursor:pointer"><input type="checkbox" style="width:26px;height:26px;flex:none;margin:0"><span>Sunscreen</span></label>
+  </div>
+</div>
+<script>
+const boxes = [...document.querySelectorAll('#items input')];
+document.getElementById('items').addEventListener('change', () => {
+  boxes.forEach(b => { b.nextElementSibling.style.textDecoration = b.checked ? 'line-through' : ''; });
+  const n = boxes.filter(b => !b.checked).length;
+  document.getElementById('left').textContent = n === 0 ? 'All done' : n === 1 ? '1 thing left' : n + ' things left';
+});
+</script>

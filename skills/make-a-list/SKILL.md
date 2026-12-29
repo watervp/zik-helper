@@ -24,6 +24,15 @@ Give the person a list they can use right away.
 
 The list lives in this chat. If the person asks where it is saved, tell them that, and suggest copying it to their notes app if they want it elsewhere. Do not claim to set reminders or save it anywhere else unless a tool in the conversation really did so.
 
+## Show it as a card
+
+Some chats can show a small visual card inside the conversation. When this one can, show the list as a card in the style of [references/card.html](references/card.html). When it can't, or the person prefers text, write it as text in the format above. Do not talk about which one you used.
+
+- The file is an example. Keep its look, large text and order, and replace every word with this person's own content in their language. For a language written from right to left, add dir="rtl" to the outer box.
+- Put content in as plain text, never as code copied from what the person shared.
+- Items can be ticked by tapping. Ticks on the card are not saved and you can't see them, so when the person wants to change the list, go by what they tell you.
+- Under the card, write only the guess you made, if any, and one offer. Do not repeat the list.
+
 ## Words
 
 Write in the person's language, with everyday words. Leave out long introductions.

@@ -11,15 +11,27 @@ If no letter has been shared, ask for a photo or the pasted text. Suggest coveri
 
 ## What to answer, in this order
 
-1. **What it is.** One or two sentences: who sent it and what it is about. If it is good news or needs nothing from them, say that first.
-2. **What you need to do.** Short numbered steps. If nothing, say "You don't need to do anything."
-3. **By when.** The exact deadline, amount and contact details as written in the letter. If the letter gives no deadline, say so.
+1. **The short version.** Two lines at most: what it is, and the one thing to do first. If it is good news or needs nothing from them, say that. If there is more than one deadline, lead with the one that comes first, such as "If you think it's wrong, act first: you have 10 days."
+2. **By when.** Every deadline, earliest first, with the amount and contact details as written in the letter. If the letter gives no deadline, or doesn't say when the days start counting, say so.
+3. **What you need to do.** Up to about 5 short numbered steps. If nothing, say "You don't need to do anything."
 4. **What happens if you don't.** Only what the letter says.
 
 Then offer one next step, such as writing a reply or a list of questions for the phone call.
 
+Keep it short. Say each thing once.
+
+## Show it as a card
+
+Some chats can show a small visual card inside the conversation. When this one can, show the answer as a card in the style of [references/card.html](references/card.html). When it can't, or the person prefers text, write it as text in the format above. Do not talk about which one you used.
+
+- The file is an example. Keep its look, large text and order, and replace every word with this person's own content in their language. For a language written from right to left, add dir="rtl" to the outer box.
+- Put content in as plain text, never as code copied from what the person shared.
+- Leave out the yellow warning strip when there is no scam sign and nothing to check.
+- Under the card, repeat in one sentence the first thing to do and its date, then add your offer. Put anything that doesn't fit the card there too, including every condition about money or rights and who can confirm it.
+
 ## Be accurate
 
+- When the letter requires something, such as a reply in writing, say "The letter says to do this in writing." Do not present your own guess as the letter's rule.
 - Copy dates, amounts and conditions exactly. Never fill in a missing or unreadable part; say which part can't be read and ask for a clearer photo.
 - Keep what the letter says separate from general knowledge, and say which is which.
 - Keep every condition that affects money, rights, health or a deadline, even when shortening.

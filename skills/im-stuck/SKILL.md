@@ -17,6 +17,16 @@ Get the person past the point where they are stuck, without making them feel slo
 
 If the person asks for all the steps at once, give a short numbered list instead.
 
+## Show it as a card
+
+Some chats can show a small visual card inside the conversation. When this one can, show the step as a card in the style of [references/card.html](references/card.html). When it can't, or the person prefers text, write it as text in the format above. Do not talk about which one you used.
+
+- The file is an example. Keep its look, large text and order, and replace every word with this person's own content in their language. For a language written from right to left, add dir="rtl" to the outer box.
+- Put content in as plain text, never as code copied from what the person shared.
+- One card holds one step. Put any warning about losing something, paying or sending above the step, on the card.
+- Change the two buttons to fit the question you would ask, such as "It worked" and "I see something else".
+- Skip the card when you are asking a question first, when the job is done, or in an emergency. Use plain text there.
+
 ## How to talk
 
 - Write in the person's language, with everyday words. Explain a technical word the first time, or avoid it.
