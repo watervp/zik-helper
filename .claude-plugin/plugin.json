@@ -1,7 +1,7 @@
 {
   "name": "zikfolk-helper",
   "displayName": "Zikfolk Helper",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Friendly everyday help in plain words: get unstuck one step at a time, make useful lists, and understand confusing letters.",
   "author": {
     "name": "Zikfolk"
@@ -12,5 +12,6 @@
     "beginners",
     "lists",
     "letters"
-  ]
+  ],
+  "homepage": "https://ai-helpers.base44.app/"
 }
