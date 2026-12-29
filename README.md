@@ -1,30 +1,38 @@
 # Zikfolk Helper
 
-Friendly everyday help for people who don't feel at home with technology. Zikfolk Helper teaches Claude to use plain words, go one step at a time, and warn you before anything risky.
+A friendly helper for everyday life. It uses plain words, goes one step at a time, and warns you before anything risky.
 
-## What it does
+## What it can do
 
-- **I'm stuck:** helps with a form, a phone setting, a website or a household job, one small step at a time.
-- **Make a list:** writes a ready-to-use list for packing, shopping, chores or a party, and updates it as you go.
-- **Explain this letter:** tells you what a letter or bill means, what to do, and by when. It also points out signs of a scam.
+| Say this | You get |
+| --- | --- |
+| "I'm stuck" | One small step at a time, for a phone, a form, a website or a job at home |
+| "Explain this letter" | What it means, what to do, and by when |
+| "Make me a list" | A list to tick off, for packing, shopping, chores or a party |
+| "Write it for me" | A short message you can copy and send yourself |
+| "Is this a scam?" | The warning signs, and what to do next |
 
-Where your Claude app can show them, answers appear as clear cards with large text: dates first on a letter, boxes to tick on a list, and one step at a time when you are stuck. Elsewhere you get the same help as text.
+Not sure? Say **"Open Zikfolk Helper"** and pick one.
+
+Where your Claude app can show them, answers appear as bright cards with large text and big buttons. Elsewhere you get the same help as text.
 
 ## Try it
 
 - "I'm stuck. I can't find where to make the letters bigger on my phone."
 - "Make me a packing list for a week in Greece."
 - "Explain this letter and tell me what I have to do."
+- "Help me write to my landlord. The heating is broken."
+- "I got a text about a parcel. Is this a scam?"
 
 You can write in any language Claude understands.
 
 ## Privacy
 
-Zikfolk Helper contains written instructions and three example card layouts. It connects to no other service, and collects or stores nothing itself. Your chat is handled by Claude as usual. Please cover ID, account and card numbers before sharing a photo of a letter.
+Zikfolk Helper contains written instructions and example card layouts. It connects to no other service, and collects or stores nothing itself. Your chat is handled by Claude as usual. Please cover ID, account and card numbers before sharing a photo.
 
 ## Good to know
 
-Claude can make mistakes, so check anything important. Zikfolk Helper gives general help and does not replace a lawyer, doctor or other professional. Lists stay in the chat where you made them, and ticks on a list card are not saved. It does not make pictures, music or videos.
+Claude can make mistakes, so check anything important. Zikfolk Helper gives general help and does not replace a lawyer, doctor, bank or other professional. It can't promise that a message is safe. It never sends messages for you. Lists stay in the chat where you made them; tap "Keep my ticks" to have Claude update the list. It does not make pictures, music or videos.
 
 ## If something doesn't work
 

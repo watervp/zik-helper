@@ -1,22 +1,31 @@
 <h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">One step to do now</h2>
-<div style="font-size:18px;line-height:1.5;color:var(--text-primary);border:1px solid var(--border-strong);border-radius:16px;overflow:hidden">
-  <div style="display:flex;gap:12px;align-items:center;background:#17203d;color:#fff;padding:16px">
-    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" style="flex:none"><circle cx="20" cy="20" r="20" fill="#ffc72e"/><circle cx="14" cy="17" r="2.4" fill="#17203d"/><circle cx="26" cy="17" r="2.4" fill="#17203d"/><path d="M12 24c4 6 12 6 16 0" fill="none" stroke="#17203d" stroke-width="2.6" stroke-linecap="round"/></svg>
-    <div style="font-size:20px;font-weight:500">Do this one thing now</div>
+<style>
+.zf{font-size:18px;line-height:1.5;color:var(--text-primary);border:2px solid #ffd35c;border-radius:24px;overflow:hidden}
+.zf b{font-weight:500}
+.zf button{min-height:52px;padding:10px 14px;font-size:17px;line-height:1.25;border-radius:16px}
+.zf .main{background:#ffd35c;color:#4a1b0c;border:0;font-weight:500}
+.zf .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.zf .wide{grid-column:1/-1}
+</style>
+<div class="zf">
+  <div style="display:flex;gap:14px;align-items:center;background:#ffd35c;color:#4a1b0c;padding:14px 16px">
+    <svg width="56" height="56" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><path d="M13 4h22a10 10 0 0 1 10 10v11a10 10 0 0 1-10 10H25l-9 9q-2 1.5-2-1v-8h-1a10 10 0 0 1-10-10V14A10 10 0 0 1 13 4z" fill="#e5533b"/><circle cx="17" cy="16" r="2.6" fill="#fff"/><circle cx="31" cy="16" r="2.6" fill="#fff"/><circle cx="11.5" cy="22" r="2.5" fill="#ff8f78"/><circle cx="36.5" cy="22" r="2.5" fill="#ff8f78"/><path d="M17 23c3 5 11 5 14 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <div><div style="font-size:21px;font-weight:500;line-height:1.25">Let's do this together</div><div style="font-size:16px;line-height:1.35">Step 1. Take your time.</div></div>
   </div>
   <div style="padding:18px 16px">
-    <div style="font-size:23px;font-weight:500;line-height:1.3;margin-bottom:12px">Open Settings on your phone.</div>
-    <div style="font-size:17px;margin-bottom:6px"><b style="font-weight:500">Where:</b> look for a small gear picture.</div>
-    <div style="font-size:17px"><b style="font-weight:500">You should see:</b> a long list of choices.</div>
-    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px">
-      <button type="button" data-say="It worked" style="min-height:52px;font-size:17px;background:#ffc72e;color:#17203d;border:0;border-radius:12px">It worked</button>
-      <button type="button" data-say="I see something else" style="min-height:52px;font-size:17px;border-radius:12px">I see something else</button>
+    <div style="font-size:24px;font-weight:500;line-height:1.3;margin-bottom:12px">Open Settings on your phone.</div>
+    <div style="margin-bottom:6px"><b>Where:</b> look for a small gear picture.</div>
+    <div><b>You should see:</b> a long list of choices.</div>
+    <div class="row">
+      <button type="button" class="main wide" data-say="It worked">It worked</button>
+      <button type="button" data-say="I can't find it">I can't find it</button>
+      <button type="button" data-say="I see something else">I see something else</button>
     </div>
   </div>
 </div>
 <script>
-document.querySelectorAll('[data-say]').forEach(b => {
-  if (typeof sendPrompt !== 'function') { b.parentElement.style.display = 'none'; return; }
+document.querySelectorAll('.zf [data-say]').forEach(b => {
+  if (typeof sendPrompt !== 'function') { b.style.display = 'none'; return; }
   b.addEventListener('click', () => sendPrompt(b.dataset.say));
 });
 </script>

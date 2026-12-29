@@ -1,8 +1,8 @@
 {
   "name": "zikfolk-helper",
   "displayName": "Zikfolk Helper",
-  "version": "0.3.0",
-  "description": "Friendly everyday help in plain words: get unstuck one step at a time, make useful lists, and understand confusing letters.",
+  "version": "0.4.0",
+  "description": "Friendly everyday help in plain words: get unstuck one step at a time, understand letters, make lists, write messages and spot scams.",
   "author": {
     "name": "Zikfolk"
   },
@@ -11,6 +11,8 @@
     "plain-language",
     "beginners",
     "lists",
-    "letters"
+    "letters",
+    "messages",
+    "scam-check"
   ]
 }

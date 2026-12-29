@@ -1,0 +1,30 @@
+<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Choose what you need help with</h2>
+<style>
+.zf{font-size:18px;line-height:1.5;color:var(--text-primary);border:2px solid #ffd35c;border-radius:24px;overflow:hidden}
+.zf b{font-weight:500}
+.zf button{min-height:52px;padding:10px 14px;font-size:17px;line-height:1.25;border-radius:16px}
+.zf .main{background:#ffd35c;color:#4a1b0c;border:0;font-weight:500}
+.zf .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.zf .wide{grid-column:1/-1}
+</style>
+<div class="zf">
+  <div style="display:flex;gap:14px;align-items:center;background:#ffd35c;color:#4a1b0c;padding:14px 16px">
+    <svg width="56" height="56" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><path d="M13 4h22a10 10 0 0 1 10 10v11a10 10 0 0 1-10 10H25l-9 9q-2 1.5-2-1v-8h-1a10 10 0 0 1-10-10V14A10 10 0 0 1 13 4z" fill="#e5533b"/><circle cx="17" cy="16" r="2.6" fill="#fff"/><circle cx="31" cy="16" r="2.6" fill="#fff"/><circle cx="11.5" cy="22" r="2.5" fill="#ff8f78"/><circle cx="36.5" cy="22" r="2.5" fill="#ff8f78"/><path d="M17 23c3 5 11 5 14 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <div><div style="font-size:21px;font-weight:500;line-height:1.25">Hello! What do you need?</div><div style="font-size:16px;line-height:1.35">Tap one, or say it your own way.</div></div>
+  </div>
+  <div style="padding:18px 16px">
+    <div style="display:grid;gap:10px">
+      <button type="button" data-say="I'm stuck and need help, one step at a time." style="display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:68px"><i class="ti ti-help" aria-hidden="true" style="font-size:24px;flex:none;width:44px;height:44px;border-radius:50%;background:#ffd35c;color:#4a1b0c;display:grid;place-items:center"></i><span><span style="display:block;font-weight:500">I'm stuck</span><span style="display:block;font-size:16px;color:var(--text-secondary)">We go one small step at a time</span></span></button>
+      <button type="button" data-say="I have a letter I want you to explain." style="display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:68px"><i class="ti ti-mail" aria-hidden="true" style="font-size:24px;flex:none;width:44px;height:44px;border-radius:50%;background:#ffd35c;color:#4a1b0c;display:grid;place-items:center"></i><span><span style="display:block;font-weight:500">Explain a letter</span><span style="display:block;font-size:16px;color:var(--text-secondary)">What it means, what to do, by when</span></span></button>
+      <button type="button" data-say="Help me make a list." style="display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:68px"><i class="ti ti-checklist" aria-hidden="true" style="font-size:24px;flex:none;width:44px;height:44px;border-radius:50%;background:#ffd35c;color:#4a1b0c;display:grid;place-items:center"></i><span><span style="display:block;font-weight:500">Make a list</span><span style="display:block;font-size:16px;color:var(--text-secondary)">Packing, shopping, chores, a party</span></span></button>
+      <button type="button" data-say="Help me write a message." style="display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:68px"><i class="ti ti-pencil" aria-hidden="true" style="font-size:24px;flex:none;width:44px;height:44px;border-radius:50%;background:#ffd35c;color:#4a1b0c;display:grid;place-items:center"></i><span><span style="display:block;font-weight:500">Write it for me</span><span style="display:block;font-size:16px;color:var(--text-secondary)">A message, a reply, a complaint</span></span></button>
+      <button type="button" data-say="Help me check if something is a scam." style="display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:68px"><i class="ti ti-shield" aria-hidden="true" style="font-size:24px;flex:none;width:44px;height:44px;border-radius:50%;background:#ffd35c;color:#4a1b0c;display:grid;place-items:center"></i><span><span style="display:block;font-weight:500">Is this a scam?</span><span style="display:block;font-size:16px;color:var(--text-secondary)">Check a text, call or email</span></span></button>
+    </div>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.zf [data-say]').forEach(b => {
+  if (typeof sendPrompt !== 'function') { b.style.display = 'none'; return; }
+  b.addEventListener('click', () => sendPrompt(b.dataset.say));
+});
+</script>
