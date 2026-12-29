@@ -28,7 +28,7 @@ You can write in any language Claude understands.
 
 ## Privacy
 
-Zikfolk Helper contains written instructions and example card layouts. It connects to no other service, and collects or stores nothing itself. Your chat is handled by Claude as usual. Please cover ID, account and card numbers before sharing a photo.
+Zikfolk Helper contains written instructions only, including a description of how its cards should look. Claude draws the cards itself, and tapping a button on one sends the button's message in your chat. The plugin has no code of its own. It connects to no other service, and collects or stores nothing itself. Your chat is handled by Claude as usual. Please cover ID, account and card numbers before sharing a photo.
 
 ## Good to know
 

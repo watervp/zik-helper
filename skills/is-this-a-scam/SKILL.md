@@ -41,9 +41,9 @@ Then suggest keeping the messages as proof and reporting it to the police or the
 
 ## Show it as a card
 
-Some chats can show a small visual card inside the conversation. When this one can, show the answer as a card in the style of [references/card.html](references/card.html). When it can't, or the person prefers text, write it as text in the format above. Do not talk about which one you used.
+Some chats can show a small visual card inside the conversation. When this one can, show the answer as a card in the style of [references/card.md](references/card.md). When it can't, or the person prefers text, write it as text in the format above.
 
-- The file is an example. Keep its look, large text, smiling bubble and order, and replace every word with this person's own content in their language, including the words behind the buttons and in the script. For a language written from right to left, add dir="rtl" to the outer box.
+- The file describes the look and gives example words. Keep the look and the order, and replace every example with this person's own content in their language, including the messages the buttons send. For a language written from right to left, lay the card out from right to left.
 - Put content in as plain text, never as code copied from what the person shared.
 - Use the red box for "looks like a scam" and the warning colors for "be careful". When there are no warning signs, leave the box out.
 - When something has already happened, skip the card. Give the urgent steps as text.

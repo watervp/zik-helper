@@ -20,9 +20,9 @@ If the person asks for all the steps at once, give a short numbered list instead
 
 ## Show it as a card
 
-Some chats can show a small visual card inside the conversation. When this one can, show the step as a card in the style of [references/card.html](references/card.html). When it can't, or the person prefers text, write it as text in the format above. Do not talk about which one you used.
+Some chats can show a small visual card inside the conversation. When this one can, show the step as a card in the style of [references/card.md](references/card.md). When it can't, or the person prefers text, write it as text in the format above.
 
-- The file is an example. Keep its look, large text, smiling bubble and order, and replace every word with this person's own content in their language, including the words behind the buttons and in the script. For a language written from right to left, add dir="rtl" to the outer box.
+- The file describes the look and gives example words. Keep the look and the order, and replace every example with this person's own content in their language, including the messages the buttons send. For a language written from right to left, lay the card out from right to left.
 - Put content in as plain text, never as code copied from what the person shared.
 - One card holds one step. Count the steps in the small line at the top, such as "Step 2. You're past the hard part." Say how many are left only when you really know.
 - Put any warning about losing something, paying or sending above the step, on the card.
