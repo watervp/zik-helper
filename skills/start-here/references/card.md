@@ -16,7 +16,7 @@ This describes the look in words. Draw it with whatever visual tool the chat off
 ## This card
 
 - Title: "Hello! What do you need?" Small line: "Tap one, or say it your own way."
-- Five wide buttons under each other, each with a simple icon in a yellow circle, a name and a short line:
+- Five wide buttons under each other, each with a simple symbol in a yellow circle, a name and a short line:
 
 | Button | Short line | Message it sends |
 | --- | --- | --- |
