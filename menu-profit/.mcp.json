@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "menu-profit": {
+      "type": "http",
+      "url": "https://menu-profit-claude.netlify.app/mcp"
+    }
+  }
+}
