@@ -28,10 +28,6 @@ Claude can make mistakes, so check anything important. Zikfolk Helper gives gene
 
 Start a new chat and use one of the examples above. If it still doesn't work, remove the plugin and add it again.
 
-## More from the maker
-
-[AI Helper](https://ai-helpers.base44.app/) is a separate website by the same maker. It makes pictures, tunes, picture-story videos and small list apps from plain words. You get three free tries, then it costs $9.99 a month or $89.99 a year. Zikfolk Helper is free, works without it, and sends it nothing.
-
 ## License
 
 Free to install and use. Copying, reselling or republishing it needs permission. See the LICENSE file.
